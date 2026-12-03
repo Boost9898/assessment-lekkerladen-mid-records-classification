@@ -1,0 +1,1146 @@
+[
+  {
+    "brand": "ABB",
+    "model": "Terra AC Wallbox",
+    "maxCurrent": 32,
+    "midCertified": false,
+    "midCertifiedPotential": "Yes (display variant)",
+    "notes": null
+  },
+  {
+    "brand": "ABB",
+    "model": "Terra AC MID Wallbox",
+    "maxCurrent": 32,
+    "midCertified": true,
+    "midCertifiedPotential": "Yes",
+    "notes": null
+  },
+  {
+    "brand": "ABL",
+    "model": "eM4",
+    "maxCurrent": 32,
+    "midCertified": true,
+    "midCertifiedPotential": "Yes",
+    "notes": null
+  },
+  {
+    "brand": "ABL",
+    "model": "emH3",
+    "maxCurrent": 32,
+    "midCertified": false,
+    "midCertifiedPotential": "Yes (optional)",
+    "notes": "MID optional"
+  },
+  {
+    "brand": "ABL",
+    "model": "emH3 MID",
+    "maxCurrent": 32,
+    "midCertified": true,
+    "midCertifiedPotential": "Yes",
+    "notes": null
+  },
+  {
+    "brand": "Alfen",
+    "model": "Eve Single S Line",
+    "maxCurrent": 16,
+    "midCertified": true,
+    "midCertifiedPotential": "Yes",
+    "notes": "11 kW max"
+  },
+  {
+    "brand": "Alfen",
+    "model": "Eve Single Plus",
+    "maxCurrent": 32,
+    "midCertified": true,
+    "midCertifiedPotential": "Yes",
+    "notes": "22 kW"
+  },
+  {
+    "brand": "Alfen",
+    "model": "Eve Single Pro Line",
+    "maxCurrent": 32,
+    "midCertified": true,
+    "midCertifiedPotential": "Yes",
+    "notes": "Up to 22 kW"
+  },
+  {
+    "brand": "Alfen",
+    "model": "Eve Double Pro Line",
+    "maxCurrent": 32,
+    "midCertified": true,
+    "midCertifiedPotential": "Yes",
+    "notes": "Dual connector"
+  },
+  {
+    "brand": "Alfen",
+    "model": "Twin",
+    "maxCurrent": 32,
+    "midCertified": true,
+    "midCertifiedPotential": "Yes",
+    "notes": null
+  },
+  {
+    "brand": "Alfen",
+    "model": "Twin 5",
+    "maxCurrent": 32,
+    "midCertified": true,
+    "midCertifiedPotential": "Yes",
+    "notes": null
+  },
+  {
+    "brand": "Alfen",
+    "model": "Twin 5 plus",
+    "maxCurrent": 32,
+    "midCertified": true,
+    "midCertifiedPotential": "Yes",
+    "notes": null
+  },
+  {
+    "brand": "ALP EV",
+    "model": "Smart Pro",
+    "maxCurrent": 32,
+    "midCertified": true,
+    "midCertifiedPotential": "Yes",
+    "notes": "22 kW max"
+  },
+  {
+    "brand": "Autel",
+    "model": "AC Ultra",
+    "maxCurrent": 32,
+    "midCertified": true,
+    "midCertifiedPotential": "Yes",
+    "notes": null
+  },
+  {
+    "brand": "Autel",
+    "model": "Maxi",
+    "maxCurrent": 32,
+    "midCertified": true,
+    "midCertifiedPotential": "Yes",
+    "notes": null
+  },
+  {
+    "brand": "Alva",
+    "model": "Max",
+    "maxCurrent": 32,
+    "midCertified": true,
+    "midCertifiedPotential": "Yes",
+    "notes": null
+  },
+  {
+    "brand": "Besen",
+    "model": "BS-20",
+    "maxCurrent": 32,
+    "midCertified": false,
+    "midCertifiedPotential": "No",
+    "notes": "Budget brand; MID meter optional via retailer, (22 kW)"
+  },
+  {
+    "brand": "Besen",
+    "model": "BS-20",
+    "maxCurrent": 32,
+    "midCertified": false,
+    "midCertifiedPotential": "No",
+    "notes": "Single-phase model, (7.4 kW)"
+  },
+  {
+    "brand": "Blue Current",
+    "model": "UMove",
+    "maxCurrent": 32,
+    "midCertified": true,
+    "midCertifiedPotential": "Yes",
+    "notes": "3,7 - 22 kW"
+  },
+  {
+    "brand": "Blue Current",
+    "model": "Nanocharge",
+    "maxCurrent": 32,
+    "midCertified": true,
+    "midCertifiedPotential": "Yes",
+    "notes": null
+  },
+  {
+    "brand": "Blue Current",
+    "model": "HMove",
+    "maxCurrent": 32,
+    "midCertified": true,
+    "midCertifiedPotential": "Yes (optional)",
+    "notes": "Electronics in meter cupboard; MID version available"
+  },
+  {
+    "brand": "Bluebuilt",
+    "model": "Business",
+    "maxCurrent": 32,
+    "midCertified": true,
+    "midCertifiedPotential": "Yes",
+    "notes": null
+  },
+  {
+    "brand": "Charge Amps",
+    "model": "Halo",
+    "maxCurrent": 16,
+    "midCertified": false,
+    "midCertifiedPotential": "No",
+    "notes": "11 kW max"
+  },
+  {
+    "brand": "Charge Amps",
+    "model": "Dawn",
+    "maxCurrent": 32,
+    "midCertified": true,
+    "midCertifiedPotential": "Yes",
+    "notes": "Up to 22 kW"
+  },
+  {
+    "brand": "Charge Amps",
+    "model": "Luna",
+    "maxCurrent": 32,
+    "midCertified": false,
+    "midCertifiedPotential": "Yes",
+    "notes": null
+  },
+  {
+    "brand": "Chargepoint",
+    "model": "Home Flex",
+    "maxCurrent": 32,
+    "midCertified": false,
+    "midCertifiedPotential": "No",
+    "notes": "Primarily North American; limited EU home presence, (EU)"
+  },
+  {
+    "brand": "CTEK",
+    "model": "Chargestorm Connected 2",
+    "maxCurrent": 32,
+    "midCertified": true,
+    "midCertifiedPotential": "Yes",
+    "notes": null
+  },
+  {
+    "brand": "Cube Charging",
+    "model": "Cube Smart",
+    "maxCurrent": 32,
+    "midCertified": true,
+    "midCertifiedPotential": "Yes",
+    "notes": "Dutch brand; up to 22 kW; MID status not confirmed"
+  },
+  {
+    "brand": "DIC",
+    "model": "Charge Easee 50122",
+    "maxCurrent": 32,
+    "midCertified": true,
+    "midCertifiedPotential": "Yes",
+    "notes": "1x 22kW"
+  },
+  {
+    "brand": "DIC",
+    "model": "Charge Easee 50144",
+    "maxCurrent": 64,
+    "midCertified": true,
+    "midCertifiedPotential": "Yes",
+    "notes": "2x22"
+  },
+  {
+    "brand": "DIC",
+    "model": "Blackbox",
+    "maxCurrent": null,
+    "midCertified": true,
+    "midCertifiedPotential": "Yes",
+    "notes": null
+  },
+  {
+    "brand": "DIC",
+    "model": "Charge Easy",
+    "maxCurrent": 32,
+    "midCertified": true,
+    "midCertifiedPotential": "Yes",
+    "notes": null
+  },
+  {
+    "brand": "Easee",
+    "model": "Home",
+    "maxCurrent": 32,
+    "midCertified": false,
+    "midCertifiedPotential": "No",
+    "notes": null
+  },
+  {
+    "brand": "Easee",
+    "model": "Charge",
+    "maxCurrent": 32,
+    "midCertified": false,
+    "midCertifiedPotential": "No",
+    "notes": null
+  },
+  {
+    "brand": "Easee",
+    "model": "Charge Max",
+    "maxCurrent": 32,
+    "midCertified": true,
+    "midCertifiedPotential": "Yes",
+    "notes": "MID-compliant model"
+  },
+  {
+    "brand": "Easee",
+    "model": "Charge Pro",
+    "maxCurrent": 32,
+    "midCertified": true,
+    "midCertifiedPotential": "Yes",
+    "notes": null
+  },
+  {
+    "brand": "Ecotap",
+    "model": "Homebox",
+    "maxCurrent": 32,
+    "midCertified": false,
+    "midCertifiedPotential": "Yes (optional)",
+    "notes": "MID on wallcharger models"
+  },
+  {
+    "brand": "Eaton",
+    "model": "GMB Mid",
+    "maxCurrent": 32,
+    "midCertified": true,
+    "midCertifiedPotential": "Yes",
+    "notes": "Mid optional"
+  },
+  {
+    "brand": "Ecotap",
+    "model": "Ecotap",
+    "maxCurrent": 32,
+    "midCertified": true,
+    "midCertifiedPotential": "Yes",
+    "notes": null
+  },
+  {
+    "brand": "Ecotap",
+    "model": "Single Wallcharger",
+    "maxCurrent": 32,
+    "midCertified": true,
+    "midCertifiedPotential": "Yes",
+    "notes": "22 kW; MID-certified meter included"
+  },
+  {
+    "brand": "Ecotap",
+    "model": "Duo Nuvia",
+    "maxCurrent": 32,
+    "midCertified": true,
+    "midCertifiedPotential": "Yes",
+    "notes": "2 x 22 kw"
+  },
+  {
+    "brand": "Ecotap",
+    "model": "Duo Wallcharger",
+    "maxCurrent": 32,
+    "midCertified": true,
+    "midCertifiedPotential": "Yes",
+    "notes": null
+  },
+  {
+    "brand": "Ecotap",
+    "model": "Duo Wide",
+    "maxCurrent": 32,
+    "midCertified": true,
+    "midCertifiedPotential": "Yes",
+    "notes": null
+  },
+  {
+    "brand": "Ecotap",
+    "model": "Duo Wide AC44",
+    "maxCurrent": 32,
+    "midCertified": true,
+    "midCertifiedPotential": "Yes",
+    "notes": null
+  },
+  {
+    "brand": "Elli",
+    "model": "Skoda Charger Connect+",
+    "maxCurrent": 16,
+    "midCertified": true,
+    "midCertifiedPotential": "Yes",
+    "notes": null
+  },
+  {
+    "brand": "Eneco",
+    "model": "Connectric",
+    "maxCurrent": 32,
+    "midCertified": true,
+    "midCertifiedPotential": "Yes",
+    "notes": "Energy provider; own-brand charger; V2G capable"
+  },
+  {
+    "brand": "Enovates",
+    "model": "Business",
+    "maxCurrent": 32,
+    "midCertified": true,
+    "midCertifiedPotential": "Yes",
+    "notes": null
+  },
+  {
+    "brand": "Enovates",
+    "model": "One",
+    "maxCurrent": 32,
+    "midCertified": true,
+    "midCertifiedPotential": "Yes",
+    "notes": null
+  },
+  {
+    "brand": "Enovates",
+    "model": "Public",
+    "maxCurrent": 32,
+    "midCertified": true,
+    "midCertifiedPotential": "Yes",
+    "notes": null
+  },
+  {
+    "brand": "Enovates",
+    "model": "Truck",
+    "maxCurrent": 63,
+    "midCertified": true,
+    "midCertifiedPotential": "Yes",
+    "notes": null
+  },
+  {
+    "brand": "Enphase",
+    "model": "IQ EV Charger 2 (3-phase)",
+    "maxCurrent": 32,
+    "midCertified": true,
+    "midCertifiedPotential": "Yes",
+    "notes": "Up to 22 kW; MID certified by NMI; solar integration"
+  },
+  {
+    "brand": "Enphase",
+    "model": "IQ EV Charger 2 (1-phase)",
+    "maxCurrent": 32,
+    "midCertified": true,
+    "midCertifiedPotential": "Yes",
+    "notes": "Up to 7.4 kW; MID certified by NMI"
+  },
+  {
+    "brand": "Etrel",
+    "model": "Inch Pro",
+    "maxCurrent": 32,
+    "midCertified": true,
+    "midCertifiedPotential": "Yes",
+    "notes": null
+  },
+  {
+    "brand": "Etrel",
+    "model": "Inch DUO",
+    "maxCurrent": 32,
+    "midCertified": true,
+    "midCertifiedPotential": "Yes",
+    "notes": null
+  },
+  {
+    "brand": "EVBox",
+    "model": "Livo",
+    "maxCurrent": 32,
+    "midCertified": false,
+    "midCertifiedPotential": "No",
+    "notes": null
+  },
+  {
+    "brand": "EVBox",
+    "model": "Livo 2",
+    "maxCurrent": 32,
+    "midCertified": false,
+    "midCertifiedPotential": "No",
+    "notes": "Solar integration"
+  },
+  {
+    "brand": "EVBox",
+    "model": "Elvi MID",
+    "maxCurrent": 32,
+    "midCertified": true,
+    "midCertifiedPotential": "Yes",
+    "notes": "MID meter variant for reimbursement"
+  },
+  {
+    "brand": "EVBox",
+    "model": "Liviqo",
+    "maxCurrent": 32,
+    "midCertified": true,
+    "midCertifiedPotential": "Yes",
+    "notes": "Business/fleet model"
+  },
+  {
+    "brand": "EVBox",
+    "model": "Businessline Hub",
+    "maxCurrent": 32,
+    "midCertified": true,
+    "midCertifiedPotential": "Yes",
+    "notes": null
+  },
+  {
+    "brand": "EVBox",
+    "model": "Businessline Satellite",
+    "maxCurrent": 32,
+    "midCertified": true,
+    "midCertifiedPotential": "Yes",
+    "notes": null
+  },
+  {
+    "brand": "EVBox",
+    "model": "Homeline MID",
+    "maxCurrent": 32,
+    "midCertified": true,
+    "midCertifiedPotential": "Yes",
+    "notes": null
+  },
+  {
+    "brand": "Flexicharge",
+    "model": "Home",
+    "maxCurrent": null,
+    "midCertified": true,
+    "midCertifiedPotential": "Yes",
+    "notes": null
+  },
+  {
+    "brand": "Free2move",
+    "model": "eProWallbox",
+    "maxCurrent": 32,
+    "midCertified": false,
+    "midCertifiedPotential": "Yes (optional)",
+    "notes": "From 7.4 kW (single phase), 11 kW and up to 22 kW"
+  },
+  {
+    "brand": "Free2move",
+    "model": "eProWallbox MID",
+    "maxCurrent": 32,
+    "midCertified": true,
+    "midCertifiedPotential": "Yes",
+    "notes": "From 7.4 kW (single phase), 11 kW and up to 22 kW"
+  },
+  {
+    "brand": "Go-e Pro",
+    "model": "CH-PRO",
+    "maxCurrent": 32,
+    "midCertified": true,
+    "midCertifiedPotential": "Yes",
+    "notes": null
+  },
+  {
+    "brand": "Growatt",
+    "model": "Thor 11AS",
+    "maxCurrent": 32,
+    "midCertified": true,
+    "midCertifiedPotential": "Yes",
+    "notes": null
+  },
+  {
+    "brand": "Growatt",
+    "model": "Thor 22AS",
+    "maxCurrent": 32,
+    "midCertified": true,
+    "midCertifiedPotential": "Yes",
+    "notes": null
+  },
+  {
+    "brand": "Hager",
+    "model": "XVL122S",
+    "maxCurrent": 32,
+    "midCertified": true,
+    "midCertifiedPotential": "Yes",
+    "notes": null
+  },
+  {
+    "brand": "Hager",
+    "model": "Witty Plus",
+    "maxCurrent": 32,
+    "midCertified": true,
+    "midCertifiedPotential": "Yes",
+    "notes": null
+  },
+  {
+    "brand": "Heidelberg",
+    "model": "Wallbox Energy Control",
+    "maxCurrent": 16,
+    "midCertified": false,
+    "midCertifiedPotential": "No",
+    "notes": "11 kW max"
+  },
+  {
+    "brand": "Hey!One",
+    "model": "Connect Plus",
+    "maxCurrent": 32,
+    "midCertified": true,
+    "midCertifiedPotential": "Yes",
+    "notes": null
+  },
+  {
+    "brand": "KEBA",
+    "model": "KeContact P30 b-series",
+    "maxCurrent": 32,
+    "midCertified": false,
+    "midCertifiedPotential": "No",
+    "notes": null
+  },
+  {
+    "brand": "KEBA",
+    "model": "KeContact P30 c-series",
+    "maxCurrent": 32,
+    "midCertified": true,
+    "midCertifiedPotential": "Yes",
+    "notes": "Cable/Socket/Shutter variants; RFID optional"
+  },
+  {
+    "brand": "KEBA",
+    "model": "KeContact P30 x-series",
+    "maxCurrent": 32,
+    "midCertified": true,
+    "midCertifiedPotential": "Yes",
+    "notes": "Cable/Socket/Shutter variants; RFID, ISO 15118; 4G optional"
+  },
+  {
+    "brand": "KEBA",
+    "model": "KeContact P30 Company Car Wall Box",
+    "maxCurrent": 16,
+    "midCertified": true,
+    "midCertifiedPotential": "Yes",
+    "notes": "Cable/Socket/Shutter variants; RFID; 11 kW"
+  },
+  {
+    "brand": "KEBA",
+    "model": "KeContact P40",
+    "maxCurrent": 32,
+    "midCertified": true,
+    "midCertifiedPotential": "Yes",
+    "notes": "Cable; RFID; single-phase"
+  },
+  {
+    "brand": "Lanova",
+    "model": "Business Advanced",
+    "maxCurrent": 32,
+    "midCertified": true,
+    "midCertifiedPotential": "Yes",
+    "notes": "Instelbaar tot 22 kW (3-fasen, 32A)"
+  },
+  {
+    "brand": "Loxone",
+    "model": "Wallbox Air MID",
+    "maxCurrent": 32,
+    "midCertified": true,
+    "midCertifiedPotential": "Yes",
+    "notes": "MID is optioneel, bewijs benodigd"
+  },
+  {
+    "brand": "LTS Solar",
+    "model": "Novacharge",
+    "maxCurrent": 32,
+    "midCertified": true,
+    "midCertifiedPotential": "Yes",
+    "notes": null
+  },
+  {
+    "brand": "Mennekes",
+    "model": "Amtron 4You 560 11",
+    "maxCurrent": 16,
+    "midCertified": true,
+    "midCertifiedPotential": "Yes",
+    "notes": "MID per mennekes.org; C2 variant"
+  },
+  {
+    "brand": "Mennekes",
+    "model": "Amtron 4Business 710 11",
+    "maxCurrent": 16,
+    "midCertified": true,
+    "midCertifiedPotential": "Yes",
+    "notes": "MID per mennekes.org; C2 variants"
+  },
+  {
+    "brand": "Mennekes",
+    "model": "Amtron 4Business 710 22",
+    "maxCurrent": 32,
+    "midCertified": true,
+    "midCertifiedPotential": "Yes",
+    "notes": "MID per mennekes.org; C2 variants"
+  },
+  {
+    "brand": "Mennekes",
+    "model": "Amtron 4Business 730 11",
+    "maxCurrent": 16,
+    "midCertified": true,
+    "midCertifiedPotential": "Yes",
+    "notes": "MID per mennekes.org; C2 variants"
+  },
+  {
+    "brand": "Mennekes",
+    "model": "Amtron 4Business 730 22",
+    "maxCurrent": 32,
+    "midCertified": true,
+    "midCertifiedPotential": "Yes",
+    "notes": "MID per mennekes.org; C2 variants"
+  },
+  {
+    "brand": "Mennekes",
+    "model": "Amtron Professional 22",
+    "maxCurrent": 32,
+    "midCertified": true,
+    "midCertifiedPotential": "Yes",
+    "notes": "MID per mennekes.org; C2/T2S/socket variants"
+  },
+  {
+    "brand": "Mennekes",
+    "model": "Amtron Professional PnC 22",
+    "maxCurrent": 32,
+    "midCertified": true,
+    "midCertifiedPotential": "Yes",
+    "notes": "MID per mennekes.org; Plug & Charge; C2/socket"
+  },
+  {
+    "brand": "Mennekes",
+    "model": "Amtron Professional E 7,4/22",
+    "maxCurrent": 32,
+    "midCertified": true,
+    "midCertifiedPotential": "Yes",
+    "notes": "MID per mennekes.org; C2/T2S/socket variants"
+  },
+  {
+    "brand": "Mennekes",
+    "model": "Amtron Professional TC 22",
+    "maxCurrent": 32,
+    "midCertified": true,
+    "midCertifiedPotential": "Yes",
+    "notes": "MID per mennekes.org; Twincharge; C2/T2S/socket"
+  },
+  {
+    "brand": "Mennekes",
+    "model": "Amtron Professional TC PnC 22",
+    "maxCurrent": 32,
+    "midCertified": true,
+    "midCertifiedPotential": "Yes",
+    "notes": "MID per mennekes.org; Twincharge PnC; C2/T2S/socket"
+  },
+  {
+    "brand": "Mennekes",
+    "model": "Amtron Professional+ 22",
+    "maxCurrent": 32,
+    "midCertified": true,
+    "midCertifiedPotential": "Yes",
+    "notes": "MID per mennekes.org; C2/socket variants"
+  },
+  {
+    "brand": "Mennekes",
+    "model": "Amtron Professional+ PnC 22",
+    "maxCurrent": 32,
+    "midCertified": true,
+    "midCertifiedPotential": "Yes",
+    "notes": "MID per mennekes.org; C2/socket variants"
+  },
+  {
+    "brand": "Mennekes",
+    "model": "Amtron Professional+ E 11",
+    "maxCurrent": 16,
+    "midCertified": true,
+    "midCertifiedPotential": "Yes",
+    "notes": "MID per mennekes.org; C2/socket variants"
+  },
+  {
+    "brand": "Mennekes",
+    "model": "Amtron Professional+ E 7,4/22",
+    "maxCurrent": 32,
+    "midCertified": true,
+    "midCertifiedPotential": "Yes",
+    "notes": "MID per mennekes.org; C2/T2S/socket variants"
+  },
+  {
+    "brand": "Mennekes",
+    "model": "Amtron Professional+ TC 22",
+    "maxCurrent": 32,
+    "midCertified": true,
+    "midCertifiedPotential": "Yes",
+    "notes": "MID per mennekes.org; Twincharge; C2/T2S/socket"
+  },
+  {
+    "brand": "Mennekes",
+    "model": "Amtron Professional+ TC PnC 22",
+    "maxCurrent": 32,
+    "midCertified": true,
+    "midCertifiedPotential": "Yes",
+    "notes": "MID per mennekes.org; Twincharge PnC; C2/T2S/socket"
+  },
+  {
+    "brand": "Nexblue",
+    "model": "Edge Max",
+    "maxCurrent": null,
+    "midCertified": true,
+    "midCertifiedPotential": "Yes",
+    "notes": null
+  },
+  {
+    "brand": "Nexblue",
+    "model": "Delta max",
+    "maxCurrent": null,
+    "midCertified": true,
+    "midCertifiedPotential": "Yes",
+    "notes": null
+  },
+  {
+    "brand": "Newmotion / Shell NM",
+    "model": "Flex 1.1",
+    "maxCurrent": 32,
+    "midCertified": true,
+    "midCertifiedPotential": "Yes",
+    "notes": null
+  },
+  {
+    "brand": "Newmotion / Shell NM",
+    "model": "Home Advanced 2.0 (optioneel)",
+    "maxCurrent": 32,
+    "midCertified": true,
+    "midCertifiedPotential": "Yes (optional)",
+    "notes": "MID optional on 2.0"
+  },
+  {
+    "brand": "Newmotion / Shell NM",
+    "model": "Home Advanced 3.0",
+    "maxCurrent": 32,
+    "midCertified": true,
+    "midCertifiedPotential": "Yes",
+    "notes": null
+  },
+  {
+    "brand": "Newmotion / Shell NM",
+    "model": "Business Lite 3.0",
+    "maxCurrent": 32,
+    "midCertified": true,
+    "midCertifiedPotential": "Yes",
+    "notes": null
+  },
+  {
+    "brand": "Newmotion / Shell NM",
+    "model": "Business Pro 3.0",
+    "maxCurrent": 32,
+    "midCertified": true,
+    "midCertifiedPotential": "Yes",
+    "notes": null
+  },
+  {
+    "brand": "Ohme",
+    "model": "Home Pro MID",
+    "maxCurrent": 32,
+    "midCertified": true,
+    "midCertifiedPotential": "Yes",
+    "notes": "7.4 kW single-phase; MID version"
+  },
+  {
+    "brand": "Ohme",
+    "model": "ePod",
+    "maxCurrent": 32,
+    "midCertified": false,
+    "midCertifiedPotential": "No",
+    "notes": "Compact untethered charger"
+  },
+  {
+    "brand": "Peblar",
+    "model": "Home",
+    "maxCurrent": 16,
+    "midCertified": false,
+    "midCertifiedPotential": "No",
+    "notes": "11 kW; no MID upgrade possible"
+  },
+  {
+    "brand": "Peblar",
+    "model": "Home Plus",
+    "maxCurrent": 32,
+    "midCertified": true,
+    "midCertifiedPotential": "Yes",
+    "notes": "22 kW; MID meter included"
+  },
+  {
+    "brand": "Peblar",
+    "model": "Business",
+    "maxCurrent": 32,
+    "midCertified": true,
+    "midCertifiedPotential": "Yes",
+    "notes": "22 kW; MID meter included; RFID"
+  },
+  {
+    "brand": "Raedian",
+    "model": "Neo",
+    "maxCurrent": 32,
+    "midCertified": true,
+    "midCertifiedPotential": "Yes",
+    "notes": null
+  },
+  {
+    "brand": "Raedian",
+    "model": "Nex",
+    "maxCurrent": 32,
+    "midCertified": true,
+    "midCertifiedPotential": "Yes",
+    "notes": null
+  },
+  {
+    "brand": "Ratio",
+    "model": "io6 Pro MID",
+    "maxCurrent": 32,
+    "midCertified": true,
+    "midCertifiedPotential": "Yes",
+    "notes": "Dutch brand; 22 kW; MID-certified meter"
+  },
+  {
+    "brand": "Ratio",
+    "model": "io7 Double MID",
+    "maxCurrent": 32,
+    "midCertified": true,
+    "midCertifiedPotential": "Yes",
+    "notes": "Dual connector"
+  },
+  {
+    "brand": "Ratio",
+    "model": "Solar MID",
+    "maxCurrent": 32,
+    "midCertified": true,
+    "midCertifiedPotential": "Yes",
+    "notes": null
+  },
+  {
+    "brand": "Ratio",
+    "model": "Solar",
+    "maxCurrent": 32,
+    "midCertified": false,
+    "midCertifiedPotential": "No",
+    "notes": "Solar-optimized charging"
+  },
+  {
+    "brand": "Ratio",
+    "model": "Start",
+    "maxCurrent": 16,
+    "midCertified": false,
+    "midCertifiedPotential": "No",
+    "notes": "Basic plug & charge model"
+  },
+  {
+    "brand": "Schneider Electric",
+    "model": "Charge Pro MID",
+    "maxCurrent": 32,
+    "midCertified": true,
+    "midCertifiedPotential": "Yes",
+    "notes": null
+  },
+  {
+    "brand": "SMA",
+    "model": "EV Charger EVC7.4-1AC-10",
+    "maxCurrent": 32,
+    "midCertified": true,
+    "midCertifiedPotential": "Yes",
+    "notes": "7.4 kW single-phase; MID per SMA datasheet"
+  },
+  {
+    "brand": "SMA",
+    "model": "EV Charger EVC22-3AC-10",
+    "maxCurrent": 32,
+    "midCertified": true,
+    "midCertifiedPotential": "Yes",
+    "notes": "22 kW three-phase; MID per SMA datasheet"
+  },
+  {
+    "brand": "Smappee",
+    "model": "EV Base",
+    "maxCurrent": 32,
+    "midCertified": true,
+    "midCertifiedPotential": "Yes",
+    "notes": null
+  },
+  {
+    "brand": "Smappee",
+    "model": "EV One",
+    "maxCurrent": 32,
+    "midCertified": true,
+    "midCertifiedPotential": "Yes",
+    "notes": null
+  },
+  {
+    "brand": "Smappee",
+    "model": "EV Wall",
+    "maxCurrent": 32,
+    "midCertified": true,
+    "midCertifiedPotential": "Yes",
+    "notes": null
+  },
+  {
+    "brand": "Smappee",
+    "model": "EV Wall Lite",
+    "maxCurrent": 32,
+    "midCertified": false,
+    "midCertifiedPotential": "No",
+    "notes": null
+  },
+  {
+    "brand": "Smappee",
+    "model": "EV Wall Home",
+    "maxCurrent": 32,
+    "midCertified": false,
+    "midCertifiedPotential": "No",
+    "notes": "MID-certified meter included"
+  },
+  {
+    "brand": "Smappee",
+    "model": "EV Wall Business",
+    "maxCurrent": 32,
+    "midCertified": true,
+    "midCertifiedPotential": "Yes",
+    "notes": "MID class B certified"
+  },
+  {
+    "brand": "Solaredge",
+    "model": "One EV Charger Pro",
+    "maxCurrent": 32,
+    "midCertified": true,
+    "midCertifiedPotential": "Yes",
+    "notes": null
+  },
+  {
+    "brand": "Solaredge",
+    "model": "se-evk22crm-01",
+    "maxCurrent": 32,
+    "midCertified": true,
+    "midCertifiedPotential": "Yes",
+    "notes": null
+  },
+  {
+    "brand": "Spelsberg",
+    "model": "Wallbox Smart Pro",
+    "maxCurrent": 16,
+    "midCertified": true,
+    "midCertifiedPotential": "Yes",
+    "notes": null
+  },
+  {
+    "brand": "Tap-point",
+    "model": "Pro LCD Cable",
+    "maxCurrent": null,
+    "midCertified": true,
+    "midCertifiedPotential": "Yes",
+    "notes": null
+  },
+  {
+    "brand": "Tesla",
+    "model": "Wall Connector 3",
+    "maxCurrent": 32,
+    "midCertified": false,
+    "midCertifiedPotential": "Yes (optional)",
+    "notes": "22 kW; MID optional variant"
+  },
+  {
+    "brand": "Tesla",
+    "model": "Wall Connector 3 MID",
+    "maxCurrent": 32,
+    "midCertified": true,
+    "midCertifiedPotential": "Yes",
+    "notes": "22 kW; MID optional variant"
+  },
+  {
+    "brand": "V2C",
+    "model": "Trydan Pro",
+    "maxCurrent": 32,
+    "midCertified": true,
+    "midCertifiedPotential": "Yes",
+    "notes": null
+  },
+  {
+    "brand": "Volt Time",
+    "model": "One",
+    "maxCurrent": 32,
+    "midCertified": false,
+    "midCertifiedPotential": "No",
+    "notes": "Dutch brand; 1-phase or 3-phase; up to 22 kW"
+  },
+  {
+    "brand": "Volt Time",
+    "model": "Source 2s",
+    "maxCurrent": 32,
+    "midCertified": false,
+    "midCertifiedPotential": "No",
+    "notes": "Home model"
+  },
+  {
+    "brand": "Volt Time",
+    "model": "Source Pro",
+    "maxCurrent": 32,
+    "midCertified": true,
+    "midCertifiedPotential": "Yes",
+    "notes": "MID-certified kWh meter"
+  },
+  {
+    "brand": "Volvo",
+    "model": "Volvo Wallbox",
+    "maxCurrent": 32,
+    "midCertified": true,
+    "midCertifiedPotential": "Yes",
+    "notes": "up to 22 kW AC charging (3-phase) or 7.4 kW (1-phase)"
+  },
+  {
+    "brand": "Volvo",
+    "model": "Volvo Wallbox Garo 3PH",
+    "maxCurrent": 32,
+    "midCertified": true,
+    "midCertifiedPotential": "Yes",
+    "notes": null
+  },
+  {
+    "brand": "Wallbox",
+    "model": "Pulsar Plus",
+    "maxCurrent": 32,
+    "midCertified": false,
+    "midCertifiedPotential": "No",
+    "notes": null
+  },
+  {
+    "brand": "Wallbox",
+    "model": "Pulsar Max",
+    "maxCurrent": 32,
+    "midCertified": false,
+    "midCertifiedPotential": "No",
+    "notes": null
+  },
+  {
+    "brand": "Wallbox",
+    "model": "Em4 (optioneel bij Pulsars)",
+    "maxCurrent": 32,
+    "midCertified": false,
+    "midCertifiedPotential": "Yes (optional)",
+    "notes": "External MID meter for Pulsars"
+  },
+  {
+    "brand": "Webasto",
+    "model": "Live",
+    "maxCurrent": 32,
+    "midCertified": false,
+    "midCertifiedPotential": "No",
+    "notes": null
+  },
+  {
+    "brand": "Webasto",
+    "model": "Unite",
+    "maxCurrent": 32,
+    "midCertified": true,
+    "midCertifiedPotential": "Yes",
+    "notes": null
+  },
+  {
+    "brand": "Zaptec",
+    "model": "Go",
+    "maxCurrent": 32,
+    "midCertified": false,
+    "midCertifiedPotential": "No",
+    "notes": null
+  },
+  {
+    "brand": "Zaptec",
+    "model": "Go 2",
+    "maxCurrent": 32,
+    "midCertified": true,
+    "midCertifiedPotential": "Yes",
+    "notes": "V2G ready; launched Feb 2025"
+  },
+  {
+    "brand": "Zaptec",
+    "model": "Pro",
+    "maxCurrent": 32,
+    "midCertified": true,
+    "midCertifiedPotential": "Yes",
+    "notes": "Multi-dwelling / commercial"
+  }
+]
